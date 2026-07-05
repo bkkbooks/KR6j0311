@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0311_000.yaml, hash: 'sha256:43ad90fb959fd609593d13d2bbba7ee01489ae1a63079423b93a622d063d9c3a'}
-  - {seq: 1, filename: KR6j0311_001.yaml, hash: 'sha256:7d10dd0e6c576d4d8de0490dd9259fa506bcc7bb7bec68589cb36358be354a8e'}
+  - {seq: 1, filename: KR6j0311_001.yaml, hash: 'sha256:88e57102ef95bfc5f28ee922f938fcb9efa0afe9d4e31959828164b12db1c5d1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0311_001.markers.yaml, hash: 'sha256:ee3efe587f337b8e323308565b7b0b4b490b116baf18dea8b13d67917e375f2d'}
+  - {seq: 0, role: markers, filename: assets/KR6j0311_000.markers.yaml, hash: 'sha256:97860a544e78ae3d5760c2bad3c518ffd87e741d5ee201457da2a5efac8b2176'}
+  - {seq: 1, role: markers, filename: assets/KR6j0311_001.markers.yaml, hash: 'sha256:e2a7b4a0175408f149ab1dc554388846b746e9f8b6fc232c3104c9bafd55dceb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -536,7 +537,4 @@ table_of_contents:
   label: 50 總攝印咒
   type: mulu
   level: 1
-hash: sha256:73f4c5d742b6ae51ddadcbe6f57806b3683fda8909a9a53e5fa549ecdb440bb3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:77f2eb9d6a6274e18747bd0052870bc0be2403444097e0b45066d88b20d5a43a
